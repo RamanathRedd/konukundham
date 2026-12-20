@@ -59,15 +59,16 @@ function App() {
             alt=""
             aria-hidden="true"
           />
-          <span>konukundham</span>
+          <span>Konukundham</span>
         </a>
-        <span className="topbar-note">the good find</span>
+        <span className="topbar-note">Your Daily Finds</span>
       </header>
 
       <section className="intro" id="home">
         <div className="intro-copy">
           <span className="eyebrow">
-            <span className="eyebrow-dot" />A little inspiration, daily
+            <span className="eyebrow-dot" />
+            FIND BETTER, FASTER
           </span>
           <h1>
             Finds you’ll
@@ -76,8 +77,8 @@ function App() {
           </h1>
           <p>Thoughtful picks for the things you love.</p>
         </div>
-        <div className="intro-sparkle" aria-hidden="true">
-          ✳
+        <div className="intro-logo-wrap" aria-hidden="true">
+          <img className="intro-logo" src="/shopping-cart-icon.png" alt="" />
         </div>
       </section>
 
@@ -151,22 +152,8 @@ function App() {
       </section>
 
       <footer className="footer-note">
-        <span className="footer-star" aria-hidden="true">
-          ✳
-        </span>
-        <p>A good find can make your whole day.</p>
-        <a
-          className="contact-link"
-          href={`mailto:${contactEmail}?subject=Contact%20or%20collaboration`}
-          aria-label={`Contact or collaborate by email at ${contactEmail}`}
-        >
-          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <rect x="2.5" y="4" width="15" height="12" rx="2" />
-            <path d="m3.5 5 6.5 5.2L16.5 5" />
-          </svg>
-          <span>Contact &amp; collaborate</span>
-          <span className="contact-email">{contactEmail}</span>
-        </a>
+        <span className="footer-legend">Discover. Explore. Find the Best.</span>
+        <p className="footer-tagline">Follow us for more amazing finds</p>
         <nav className="social-links" aria-label="Social media">
           {socialLinks.map((social) => (
             <a
@@ -220,7 +207,23 @@ function App() {
             </a>
           ))}
         </nav>
-        <span className="footer-caption">CURATED WITH A LITTLE LOVE</span>
+        <p className="affiliate-disclaimer">
+          The products listed on this page contain affiliate links. When you
+          purchase any product, Konukundham may earn a commission. If you have
+          any queries, please contact us using the email below.
+        </p>
+        <a
+          className="contact-link"
+          href={`mailto:${contactEmail}?subject=Contact%20or%20collaboration`}
+          aria-label={`Contact or collaborate by email at ${contactEmail}`}
+        >
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2.5" y="4" width="15" height="12" rx="2" />
+            <path d="m3.5 5 6.5 5.2L16.5 5" />
+          </svg>
+          <span className="contact-label">Contact &amp; collaborations :</span>
+          <span className="contact-email">{contactEmail}</span>
+        </a>
         <span className="copyright">
           © {currentYear} Konukundham. All rights reserved.
         </span>

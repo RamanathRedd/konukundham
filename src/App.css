@@ -107,21 +107,19 @@
   font-size: 13px;
 }
 
-.intro-sparkle {
+.intro-logo-wrap {
   position: absolute;
-  top: 26px;
+  top: 35px;
   right: -9px;
-  display: grid;
   width: 94px;
-  height: 94px;
-  place-items: center;
-  border: 1px solid rgba(235, 181, 0, 0.45);
-  border-radius: 37% 63% 62% 38% / 40% 42% 58% 60%;
-  background: linear-gradient(145deg, #fff7d9, #ffe58a);
-  color: #0b2b50;
-  font-size: 58px;
-  line-height: 1;
-  animation: float 5s ease-in-out infinite;
+  height: 68px;
+  animation: float 2s ease-in-out infinite;
+}
+
+.intro-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .browse {
@@ -512,45 +510,78 @@
 }
 
 .footer-note {
+  position: relative;
   display: grid;
   justify-items: center;
-  margin-top: 35px;
-  padding: 20px 0 4px;
-  border-top: 1px solid #f0ece6;
+  margin-top: 32px;
+  padding: 22px 16px 16px;
+  border: 1px solid rgba(232, 187, 56, 0.55);
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(242, 194, 48, 0.2), transparent 55%),
+    #fffaf0;
+  box-shadow: 0 14px 32px rgba(11, 43, 80, 0.12);
   text-align: center;
 }
 
-.footer-star {
-  color: #e4a900;
-  font-size: 21px;
+.footer-legend {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border: 2px solid #e8bb38;
+  border-radius: 999px;
+  transform: translateX(-50%);
+  background: linear-gradient(110deg, #0b2b50, #153d66);
+  box-shadow: 0 3px 9px rgba(11, 43, 80, 0.18);
+  color: #fff3c8;
+  font-family: var(--font-display);
+  font-size: clamp(11px, 3vw, 15px);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
 }
 
-.footer-note p {
-  margin: 6px 0;
-  color: #71685f;
+.footer-tagline {
+  margin: 0;
+  color: #0b2b50;
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 15px;
   font-style: italic;
 }
 
 .contact-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   margin: 5px 0 2px;
-  padding: 8px 11px;
-  border: 1px solid #eee6d4;
-  border-radius: 999px;
-  background: #fff;
-  color: #756d62;
-  font-size: 10px;
+  padding: 8px 10px;
+  border: 1px solid #f2b900;
+  border-radius: 14px;
+  background: transparent;
+  color: #0b2b50;
+  font-size: 9px;
+  font-weight: 600;
   text-decoration: none;
-  transition: border-color 180ms ease, transform 180ms ease;
+  white-space: nowrap;
+  transition:
+    background 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .contact-link:hover {
   transform: translateY(-1px);
-  border-color: #e8bb38;
+  border-color: #0b2b50;
 }
 
 .contact-link:focus-visible {
@@ -559,10 +590,10 @@
 }
 
 .contact-link svg {
-  width: 15px;
-  height: 15px;
+  width: 14px;
+  height: 14px;
   flex: 0 0 auto;
-  stroke: #0b2b50;
+  stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.5;
@@ -570,34 +601,43 @@
 
 .contact-email {
   color: #0b2b50;
+  font-size: 9px;
   font-weight: 700;
+}
+
+.affiliate-disclaimer {
+  width: min(100%, 350px);
+  margin: 12px 0 5px;
+  color: #756d62;
+  font-size: 8.5px;
+  line-height: 1.5;
 }
 
 .social-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px 16px;
-  margin: 10px 0 12px;
+  gap: 10px 18px;
+  margin: 12px 0 10px;
 }
 
 .social-link {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: #81786f;
-  font-size: 10px;
+  color: #0b2b50;
+  font-size: 11px;
   font-weight: 650;
   text-decoration: none;
   transition: color 180ms ease;
 }
 
 .social-link:hover {
-  color: #e56e4d;
+  color: #9a7200;
 }
 
 .social-link:focus-visible {
-  outline: 2px solid #f06e4c;
+  outline: 2px solid #e4a900;
   outline-offset: 2px;
 }
 
@@ -632,16 +672,9 @@
   fill: currentColor;
 }
 
-.footer-caption {
-  color: #aaa198;
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-}
-
 .copyright {
-  margin-top: 12px;
-  color: #aaa198;
+  margin-top: 14px;
+  color: #898176;
   font-size: 9px;
 }
 
