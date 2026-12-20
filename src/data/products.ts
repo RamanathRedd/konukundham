@@ -5,10 +5,23 @@ export const productCategories = [
   // "Tech",
   // "Style",
   "Home",
-  // "Everyday",
+  "Everyday",
 ] as const;
 
 export const products: Product[] = [
+  {
+    id: "bike-break-lock",
+    number: 2,
+    name: "Bike Break Lock",
+    category: "Everyday",
+    imageUrl:
+      "https://deodap.in/cdn/shop/files/01_211f032b-22d9-43cd-8cc5-24ac6b6a69f7.jpg?v=1796303046&width=1920",
+    imageAlt: "Bike break lock",
+    productUrl:
+      "https://www.flipkart.com/imad-hadle-bar-lock-handle-disc-brake-lever/p/itm1eb6869206434?pid=BLKH5YKJ5HZPCNWZ&lid=LSTBLKH5YKJ5HZPCNWZYG3H9Y&marketplace=FLIPKART&cmpid=content_bike-lock_8965229628_gmc&yts_program=a&affExtParam1=YT3--FuPs35fLF9d0fz3bP8FYKaczo30gu2rkI1gKnd5lvCtKzRfJ_w10HYfZ6C_5X7Evi8LzoYmak8bXDT0cNulofVuLkNaKg&affid=ytflipkart&nonce=6427681172708764852&expiry=1797856506&sig=AZsbpkiKU8w5b9ezLF8NStinnmPkQvIMDhGoGUJTtZZoFK_Z2A&_refId=&_appId=WA",
+    retailer: "Flipkart",
+    color: "lilac",
+  },
   {
     id: "royal-enfield-bike",
     number: 1,
@@ -21,18 +34,6 @@ export const products: Product[] = [
     retailer: "Flipkart",
     color: "peach",
   },
-  // {
-  //   id: "everyday-tote",
-  //   number: 6,
-  //   name: "The everyday carryall",
-  //   category: "Style",
-  //   imageUrl:
-  //     "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=85",
-  //   imageAlt: "Structured leather handbag",
-  //   productUrl: "https://www.flipkart.com/",
-  //   retailer: "Flipkart",
-  //   color: "lilac",
-  // },
   // {
   //   id: "retro-sneakers",
   //   number: 5,
