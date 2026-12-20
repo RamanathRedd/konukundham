@@ -4,16 +4,24 @@ import { products, productCategories } from "./data/products";
 import "./App.css";
 
 const currentYear = new Date().getFullYear();
-const contactEmail = "hello@example.com";
+const contactEmail = "konukundham@gmail.com";
 const socialLinks = [
   {
     name: "Instagram",
     icon: "instagram",
     url: "https://www.instagram.com/konukundham?fqnt=b21ibHZqMTlxNmxy",
   },
-  { name: "YouTube", icon: "youtube", url: "https://www.youtube.com/" },
-  { name: "Facebook", icon: "facebook", url: "https://www.facebook.com/" },
-  { name: "Telegram", icon: "telegram", url: "https://telegram.org/" },
+  {
+    name: "YouTube",
+    icon: "youtube",
+    url: "https://www.youtube.com/@Konukundham",
+  },
+  {
+    name: "Facebook",
+    icon: "facebook",
+    url: "https://www.facebook.com/share/19SjdxwuBp/",
+  },
+  { name: "Telegram", icon: "telegram", url: "https://t.me/konukundham" },
 ] as const;
 
 function App() {
