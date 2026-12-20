@@ -18,8 +18,8 @@ export const products: Product[] = [
       "https://deodap.in/cdn/shop/files/01_211f032b-22d9-43cd-8cc5-24ac6b6a69f7.jpg?v=1796303046&width=1920",
     imageAlt: "Bike break lock",
     productUrl:
-      "https://www.flipkart.com/imad-hadle-bar-lock-handle-disc-brake-lever/p/itm1eb6869206434?pid=BLKH5YKJ5HZPCNWZ&lid=LSTBLKH5YKJ5HZPCNWZYG3H9Y&marketplace=FLIPKART&cmpid=content_bike-lock_8965229628_gmc&yts_program=a&affExtParam1=YT3--FuPs35fLF9d0fz3bP8FYKaczo30gu2rkI1gKnd5lvCtKzRfJ_w10HYfZ6C_5X7Evi8LzoYmak8bXDT0cNulofVuLkNaKg&affid=ytflipkart&nonce=6427681172708764852&expiry=1797856506&sig=AZsbpkiKU8w5b9ezLF8NStinnmPkQvIMDhGoGUJTtZZoFK_Z2A&_refId=&_appId=WA",
-    retailer: "Flipkart",
+      "https://www.amazon.in/dp/B0DL4LRWSH?hatke-svgs=cb&pp-svgs=440&bh-cb=eyJkYlByaWNlIjozOTksImRiT29zIjowfQ&th=1",
+    retailer: "Amazon",
     color: "lilac",
   },
   {
