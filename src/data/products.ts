@@ -17,9 +17,8 @@ export const products: Product[] = [
     imageUrl:
       "https://deodap.in/cdn/shop/files/01_211f032b-22d9-43cd-8cc5-24ac6b6a69f7.jpg?v=1796303046&width=1920",
     imageAlt: "Bike break lock",
-    productUrl:
-      "https://www.amazon.in/dp/B0DL4LRWSH?hatke-svgs=cb&pp-svgs=440&bh-cb=eyJkYlByaWNlIjozOTksImRiT29zIjowfQ&th=1",
-    retailer: "Amazon",
+    productUrl: "https://www.wishlink.com/share/6wwnja",
+    retailer: "Flipkart",
     color: "lilac",
   },
   {
